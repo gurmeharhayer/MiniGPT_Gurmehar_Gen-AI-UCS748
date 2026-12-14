@@ -1,0 +1,96 @@
+{
+ "table": [
+  {
+   "setting": "Greedy",
+   "real_words": 1.0,
+   "real_words_std": 0.0,
+   "distinct_words": 0.07048565121412803,
+   "distinct_words_std": 0.0,
+   "repeated_4grams": 0.8713975455046884,
+   "repeated_4grams_std": 0.0,
+   "copied_8grams": 0.0,
+   "copied_8grams_std": 0.0
+  },
+  {
+   "setting": "Temperature 0.5",
+   "real_words": 0.9846598125623712,
+   "real_words_std": 0.005565651788295372,
+   "distinct_words": 0.5800854502027613,
+   "distinct_words_std": 0.013818087561157814,
+   "repeated_4grams": 0.001724726775956284,
+   "repeated_4grams_std": 0.002987314405130748,
+   "copied_8grams": 0.0,
+   "copied_8grams_std": 0.0
+  },
+  {
+   "setting": "Temperature 0.8",
+   "real_words": 0.949293896011394,
+   "real_words_std": 0.002604236171940201,
+   "distinct_words": 0.7045225092349168,
+   "distinct_words_std": 0.012221885399291987,
+   "repeated_4grams": 0.0,
+   "repeated_4grams_std": 0.0,
+   "copied_8grams": 0.0,
+   "copied_8grams_std": 0.0
+  },
+  {
+   "setting": "Temperature 1.0",
+   "real_words": 0.8878118563508702,
+   "real_words_std": 0.008842337313269529,
+   "distinct_words": 0.7626792666297767,
+   "distinct_words_std": 0.004828682351101561,
+   "repeated_4grams": 0.0,
+   "repeated_4grams_std": 0.0,
+   "copied_8grams": 0.0,
+   "copied_8grams_std": 0.0
+  },
+  {
+   "setting": "Temperature 1.5",
+   "real_words": 0.6616716469155312,
+   "real_words_std": 0.01600175793339157,
+   "distinct_words": 0.8910156546987217,
+   "distinct_words_std": 0.009532450142219172,
+   "repeated_4grams": 0.0,
+   "repeated_4grams_std": 0.0,
+   "copied_8grams": 0.0,
+   "copied_8grams_std": 0.0
+  },
+  {
+   "setting": "Top-k (k=10)",
+   "real_words": 0.9357517625197014,
+   "real_words_std": 0.009687615414119093,
+   "distinct_words": 0.7141500077176195,
+   "distinct_words_std": 0.014597311310860395,
+   "repeated_4grams": 0.0,
+   "repeated_4grams_std": 0.0,
+   "copied_8grams": 0.0,
+   "copied_8grams_std": 0.0
+  },
+  {
+   "setting": "Top-p (p=0.9)",
+   "real_words": 0.9536572555896469,
+   "real_words_std": 0.004578922716721583,
+   "distinct_words": 0.7337261765500201,
+   "distinct_words_std": 0.008822167957012822,
+   "repeated_4grams": 0.0,
+   "repeated_4grams_std": 0.0,
+   "copied_8grams": 0.0,
+   "copied_8grams_std": 0.0
+  }
+ ],
+ "reference": {
+  "real_words": 0.9605338509890813,
+  "distinct_words": 0.7243646366292734,
+  "repeated_4grams": 0.0018851026045229593,
+  "copied_8grams": 0.0
+ },
+ "samples": {
+  "Greedy": "ROMEO:\nI will not see the strange of the sea of the season of the season of the season of the season of the sea of the state of the sea of the state of the sea of the state of the sea of the state of the sea of the state of the sea of the sea of the state of the sea of the state of the sea of the state of the sea of the state of the sea of the state of the sea of the sea of the state of the sea of the state of the sea of the state of the sea of the state of the sea of the state of the sea of the sea of the state of the sea of the state of the sea of the state of the sea of the state of the sea of th",
+  "Temperature 0.5": "ROMEO:\nI should not be made an hour lord, and shall say all a death,\nThat were done her so for the brief of this sight\nThe way of a man that a house that thou shall be contraction\nShall be pretty to the correctors of thy hands\nOf his man in the father's crown; and prove the story of the state.\n\nFirst Servingman:\nAnd you think at the matter to the countent,\nTo make the world way to my son,\nAnd with the last of the rest tream?\n\nCOMINIUS:\nI had been discorder him to the day:\nI'll say the tongue of the consent that he should speak so the new son of your father.\n\nKING EDWARD IV:\nAnd my son; and with the ",
+  "Temperature 0.8": "ROMEO:\nI see your house?\nThe country by me, but the race of a deam;\nThat I should part, no for a body of the life,\nAnd then an impart mother and invitation on his heart.\nWhat I do not love the great that Tarwick with thy hands\nOf his mind part, and some troachests patches not counsel of the love intmost in it.\n\nBARNAR:\nHow to any means with yourself,\nAnd this manner is in this hand, and he do with\nExcall but of the heir remembers of the heads, and,\nHere's you may be with his father;\nAnd by proof, and he the prince and flowers\nTo be since a' Warwicking, they are set to my mother,\nHer brother little o",
+  "Temperature 1.0": "ROMEO:\nI seow here!\nMenenius:\nHe isally I might strength!\n\nAUFIDIUS:\nTake you should ever your against sun.\n\nKING HENRY VI\nGod'st do.\n\nPATCLIFF:\nFor you\nWelcomes his penitence kings, so much begg'd us lark,\nYour woman, your's folt condemning professed. What doest for't execution\nWere strikenly beingment; but belt York: breath, they are wige\nTo road thy Bloodey.\nWhy will no dischanger together with\nExcall support wrehence, my lord, Marcius, do, and,\nHere'er he may did, besides a make the bed:\nHow, and he I come the scent.\n\nKING RICHARD III:\nI show not parties, my explain, my head. He must seems to a ",
+  "Temperature 1.5": "ROMEO:\nBeseow hers!\nMe? What:\nHho aally, and sphy werranious wagam;\nRan rewards, neite, no for a bhoriesumes,\nby sir, I'll be kneed memf, bid; hoilE sai\nGood tessal, ascapers I think. TAKE WArwardsmuth,  TArwick\nwhilst ylla'am, my condemnication by\nBots troachests, to-mering\nby Wagainst, they love\ntmering in quitter are restsjaid\nEscaped gives VoicenEOx to heaRSham within fearl to myself?Sed KING \nExEKY: But does rehencer, falishmerh'd.\nYou have said Bole. Chome, G, what: I's a makept,\nAb'd thosest-canse of prize? and this, gross;\nSo, will't see\nanify, rries, my espection\nIs fixe to bush\nthumnessio,",
+  "Top-k (k=10)": "ROMEO:\nI see your house?\nThe counseal of all: shall say, but we am;\nThat I should take, so for a bhoriest as I am\nHe that so lives of my mother pile save an informicate daughter\nWith so much beggled them from the mind: alas' he made him.\n\nDUCKING RICHARD III:\nThis interest more to a sorrow flower of this being bed.\n\nMARGARET:\nOf the matter.\nTherein who maked you have sworn so like my son?\nA man with talk out of twed mind,\nHe's but far all best all,\nHere'er he may did, besides a make the bedding of this block,\nHow is the scate: so it in misdness,\nAnd, satride, my lord, I do not to this; but with othe",
+  "Top-p (p=0.9)": "ROMEO:\nI see your house all and mistress\nMake you with the received can hear\nThe dead of my worst houses the lifest that thou knew our friends;\nYet could along some precious pursuing.\n\nANGELO:\nMadam, for from the mistracter'd forth, and that profess\nTo rison and blood upon my cousin, so, the chario more is it.\n\nBARNAR:\nHow too they are with your happy; and he must be strucked my difference do with foul me.\nI do present me, farewell; 'tis the business of him, when the dams should not speak a thousand that I do not like the dog:\nSo it is instant that you true;\nOr I speak with this struck crew in thy w"
+ }
+}

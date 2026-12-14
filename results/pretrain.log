@@ -1,0 +1,27 @@
+parameters: 819,584   train characters: 5,550,859
+step     0  train 4.365  val 4.365  3s
+step   250  train 2.765  val 2.439  82s
+step   500  train 2.300  val 2.170  165s
+step   750  train 2.062  val 2.005  251s
+step  1000  train 1.905  val 1.910  334s
+step  1250  train 1.790  val 1.838  417s
+step  1500  train 1.705  val 1.780  501s
+step  1750  train 1.638  val 1.733  581s
+step  2000  train 1.592  val 1.705  664s
+step  2250  train 1.556  val 1.694  749s
+step  2500  train 1.527  val 1.668  823s
+step  2750  train 1.500  val 1.653  899s
+step  3000  train 1.481  val 1.635  975s
+step  3250  train 1.463  val 1.617  1048s
+step  3500  train 1.452  val 1.609  1123s
+step  3750  train 1.435  val 1.600  1201s
+step  4000  train 1.420  val 1.593  1281s
+step  4250  train 1.409  val 1.577  1361s
+step  4500  train 1.403  val 1.572  1443s
+step  4750  train 1.390  val 1.567  1523s
+step  5000  train 1.382  val 1.558  1602s
+step  5250  train 1.374  val 1.557  1681s
+step  5500  train 1.371  val 1.549  1764s
+step  5750  train 1.371  val 1.547  1843s
+step  6000  train 1.369  val 1.545  1921s
+test loss 1.5179528705569465
