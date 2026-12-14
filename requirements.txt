@@ -1,0 +1,7 @@
+# Python 3.10 or newer. Everything runs on a normal CPU.
+torch>=2.4
+streamlit>=1.35
+numpy>=1.26
+pandas>=2.1
+matplotlib>=3.8
+pytest>=8.0
